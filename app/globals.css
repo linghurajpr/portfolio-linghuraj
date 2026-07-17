@@ -1,0 +1,136 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+}
+
+/* Dark is the primary, designed experience */
+:root {
+  color-scheme: dark;
+  --background: oklch(0.145 0.004 285.8); /* #09090B feel */
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.178 0.004 285.8); /* #111111 surface */
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.178 0.004 285.8);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.645 0.17 258); /* #4F8CFF blue */
+  --primary-foreground: oklch(0.145 0.004 285.8);
+  --secondary: oklch(0.55 0.24 295); /* #7C3AED violet accent */
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.24 0.005 285.8);
+  --muted-foreground: oklch(0.68 0.006 285.8);
+  --accent: oklch(0.24 0.005 285.8);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.62 0.22 25);
+  --border: oklch(1 0 0 / 8%);
+  --input: oklch(1 0 0 / 12%);
+  --ring: oklch(0.645 0.17 258);
+  --chart-1: oklch(0.645 0.17 258);
+  --chart-2: oklch(0.55 0.24 295);
+  --chart-3: oklch(0.7 0.14 230);
+  --chart-4: oklch(0.75 0.12 200);
+  --chart-5: oklch(0.6 0.1 270);
+  --radius: 0.75rem;
+}
+
+.light {
+  color-scheme: light;
+  --background: oklch(0.99 0 0);
+  --foreground: oklch(0.16 0.004 285.8);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.16 0.004 285.8);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.16 0.004 285.8);
+  --primary: oklch(0.55 0.19 258);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.5 0.24 295);
+  --secondary-foreground: oklch(0.99 0 0);
+  --muted: oklch(0.96 0.002 285.8);
+  --muted-foreground: oklch(0.5 0.006 285.8);
+  --accent: oklch(0.96 0.002 285.8);
+  --accent-foreground: oklch(0.16 0.004 285.8);
+  --destructive: oklch(0.58 0.22 25);
+  --border: oklch(0.16 0.004 285.8 / 10%);
+  --input: oklch(0.16 0.004 285.8 / 14%);
+  --ring: oklch(0.55 0.19 258);
+  --chart-1: oklch(0.55 0.19 258);
+  --chart-2: oklch(0.5 0.24 295);
+  --chart-3: oklch(0.6 0.14 230);
+  --chart-4: oklch(0.65 0.12 200);
+  --chart-5: oklch(0.5 0.1 270);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: color-mix(in oklch, var(--card) 60%, transparent);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+  }
+  .text-gradient {
+    background: linear-gradient(
+      120deg,
+      var(--foreground) 0%,
+      var(--foreground) 40%,
+      var(--primary) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+  .grid-bg {
+    background-image:
+      linear-gradient(to right, color-mix(in oklch, var(--foreground) 5%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in oklch, var(--foreground) 5%, transparent) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+}
