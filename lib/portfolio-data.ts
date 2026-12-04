@@ -8,9 +8,8 @@ export const profile = {
   role: 'Aspiring AI Systems & Security Engineer',
   // Editable placeholder links — replace with your real URLs.
   email: 'linghurajpr@gmail.com',
-  resumeUrl: '/resume.pdf',
   photo: '/profile.png',
-  location: 'India → Paris, France',
+  location: 'Paris, France',
   taglines: ['Artificial Intelligence', 'Computer Vision', 'AI Agents', 'Generative AI'],
   specialties: ['Computer Vision', 'Generative AI', 'Machine Learning'],
   socials: {
@@ -23,7 +22,7 @@ export const profile = {
 export const about = {
   headline: 'Building intelligent systems that see, understand, and act.',
   paragraphs: [
-    'I am an aspiring AI Systems & Security Engineer who completed a Bachelor of Technology in Information Technology, and I will pursue an MSc in Artificial Intelligence Systems at EPITA School of Engineering and Computer Science, France.',
+    'I completed a Bachelor of Technology in Information Technology and am currently pursuing an MSc in Artificial Intelligence Systems at EPITA School of Engineering and Computer Science in Paris, France.',
     'My work sits at the intersection of computer vision, generative AI, and intelligent automation — from patent-backed traffic systems to diffusion-based design tools and assistive technology for the visually impaired.',
   ],
   interests: [
@@ -176,6 +175,7 @@ export const projects: Project[] = [
     slug: 'echosight',
     title: 'EchoSight',
     tagline: 'An offline edge-AI prototype built at a Paris defense-tech hackathon.',
+    image: '/projects/echosight.svg',
     period: 'November 2026',
     context: 'European Defense Tech Hackathon · Paris',
     badge: '48-hour Hackathon Project',
@@ -472,8 +472,8 @@ export const education: EducationItem[] = [
     degree: 'MSc, Artificial Intelligence Systems',
     field: 'Artificial Intelligence',
     institution: 'EPITA School of Engineering and Computer Science',
-    location: 'France',
-    note: 'Incoming Student',
+    location: 'Paris, France',
+    note: 'Currently pursuing',
     current: true,
   },
   {
@@ -486,7 +486,7 @@ export const education: EducationItem[] = [
 
 export const achievements: string[] = [
   'Three patent applications in applied AI (traffic systems, assistive vision, and generative interior design)',
-  'Admitted to MSc in Artificial Intelligence Systems at EPITA, France',
+  'Currently pursuing an MSc in Artificial Intelligence Systems at EPITA in Paris, France',
   'Built end-to-end computer vision and generative AI systems from research to prototype',
 ]
 

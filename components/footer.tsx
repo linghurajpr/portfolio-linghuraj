@@ -9,7 +9,6 @@ const footerLinks = [
   { label: "Certifications", href: "/#certifications" },
   { label: "Patents", href: "/#patents" },
   { label: "Education", href: "/#education" },
-  { label: "Resume", href: "/resume" },
   { label: "Contact", href: "/#contact" },
 ];
 

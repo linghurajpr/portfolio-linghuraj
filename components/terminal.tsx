@@ -18,7 +18,6 @@ function buildResponse(raw: string): string[] {
         "  about       Who is Linghuraj?",
         "  projects    List featured projects",
         "  skills      Technical skill stack",
-        "  resume      Open the resume page",
         "  education   Academic background",
         "  patents     Filed patents",
         "  github      Open GitHub profile",
@@ -46,8 +45,6 @@ function buildResponse(raw: string): string[] {
       return patents.flatMap((p) => [`${p.title}`, `  ${p.number} · ${p.status}`, ""])
     case "contact":
       return [`Email:    ${profile.email}`, `GitHub:   ${profile.socials.github}`, `LinkedIn: ${profile.socials.linkedin}`]
-    case "resume":
-      return ["__NAV__/resume"]
     case "github":
       return [`__EXT__${profile.socials.github}`]
     case "linkedin":
@@ -90,11 +87,6 @@ export function Terminal() {
 
     if (response[0] === "__CLEAR__") {
       setLines([])
-      return
-    }
-    if (response[0]?.startsWith("__NAV__")) {
-      const path = response[0].replace("__NAV__", "")
-      window.location.href = path
       return
     }
     if (response[0]?.startsWith("__EXT__")) {

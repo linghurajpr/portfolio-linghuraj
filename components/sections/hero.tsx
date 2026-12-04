@@ -3,7 +3,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
-import { ArrowUpRight, Download, Github, Linkedin } from 'lucide-react'
+import { ArrowUpRight, Github, Linkedin } from 'lucide-react'
 import { profile } from '@/lib/portfolio-data'
 import { Typewriter } from '@/components/typewriter'
 
@@ -62,8 +62,8 @@ export function Hero() {
             className="mt-6 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground"
           >
             I build intelligent systems that see, understand, and act — spanning
-            computer vision, generative AI, and machine learning. Two patents filed,
-            and an MSc in AI Systems ahead at EPITA, France.
+            computer vision, generative AI, and machine learning. I am currently
+            pursuing an MSc in Artificial Intelligence Systems at EPITA in Paris.
           </motion.p>
 
           <motion.div
@@ -78,13 +78,6 @@ export function Hero() {
             >
               View Projects
               <ArrowUpRight className="size-4" />
-            </Link>
-            <Link
-              href={profile.resumeUrl}
-              className="inline-flex items-center gap-1.5 rounded-full border border-border/70 bg-card/40 px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-border hover:bg-card"
-            >
-              <Download className="size-4" />
-              Download Resume
             </Link>
             <div className="flex items-center gap-2">
               <Link
@@ -131,11 +124,11 @@ export function Hero() {
             </div>
           </div>
           <div className="glass absolute -bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-3 rounded-full border border-border/60 px-4 py-2 text-xs">
-            <span className="font-semibold text-foreground">2</span>
-            <span className="text-muted-foreground">Patents filed</span>
+            <span className="font-semibold text-foreground">3</span>
+            <span className="text-muted-foreground">Patent applications</span>
             <span className="h-3 w-px bg-border" />
             <span className="font-semibold text-foreground">EPITA</span>
-            <span className="text-muted-foreground">Incoming MSc</span>
+            <span className="text-muted-foreground">MSc student</span>
           </div>
         </motion.div>
       </div>

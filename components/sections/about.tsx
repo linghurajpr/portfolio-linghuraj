@@ -19,7 +19,7 @@ export function About() {
           <div className="flex flex-wrap gap-3 pt-2">
             <div className="inline-flex items-center gap-2 rounded-full border border-border/60 bg-card/40 px-4 py-2 text-sm">
               <GraduationCap className="size-4 text-primary" />
-              MSc AI Systems · EPITA, France
+              MSc AI Systems · EPITA, Paris
             </div>
             <div className="inline-flex items-center gap-2 rounded-full border border-border/60 bg-card/40 px-4 py-2 text-sm">
               <Sparkles className="size-4 text-primary" />

@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Github, Linkedin, Menu, X, FileText } from 'lucide-react'
+import { Github, Linkedin, Menu, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { profile } from '@/lib/portfolio-data'
 import { ThemeToggle } from '@/components/theme-toggle'
@@ -14,7 +14,6 @@ const navLinks = [
   { label: 'Skills', href: '/#skills' },
   { label: 'Certifications', href: '/#certifications' },
   { label: 'Education', href: '/#education' },
-  { label: 'Resume', href: '/resume' },
   { label: 'Contact', href: '/#contact' },
 ]
 
@@ -92,13 +91,6 @@ export function Navbar() {
               <Linkedin className="size-4" />
             </Link>
             <ThemeToggle className="hidden sm:inline-flex" />
-            <Link
-              href="/resume"
-              className="hidden items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90 md:inline-flex"
-            >
-              <FileText className="size-3.5" />
-              Resume
-            </Link>
             <button
               type="button"
               aria-label="Open menu"
