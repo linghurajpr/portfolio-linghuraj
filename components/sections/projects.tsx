@@ -9,7 +9,7 @@ export function Projects() {
         <SectionHeading
           eyebrow="Selected Work"
           title="Projects that ship intelligence"
-          description="Patent-backed systems and applied research across computer vision, generative AI, and NLP."
+          description="Applied projects across computer vision, generative AI, NLP, and practical software systems."
         />
 
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">

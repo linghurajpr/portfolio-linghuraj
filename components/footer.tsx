@@ -6,6 +6,7 @@ import { profile } from "@/lib/portfolio-data";
 const footerLinks = [
   { label: "Projects", href: "/#projects" },
   { label: "Skills", href: "/#skills" },
+  { label: "Certifications", href: "/#certifications" },
   { label: "Patents", href: "/#patents" },
   { label: "Education", href: "/#education" },
   { label: "Resume", href: "/resume" },

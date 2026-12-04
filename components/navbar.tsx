@@ -12,6 +12,7 @@ const navLinks = [
   { label: 'Home', href: '/#home' },
   { label: 'Projects', href: '/#projects' },
   { label: 'Skills', href: '/#skills' },
+  { label: 'Certifications', href: '/#certifications' },
   { label: 'Education', href: '/#education' },
   { label: 'Resume', href: '/resume' },
   { label: 'Contact', href: '/#contact' },

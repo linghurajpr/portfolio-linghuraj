@@ -1,9 +1,28 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { Download, Github, Linkedin, Mail, GraduationCap, FolderGit2, Award, Sparkles } from "lucide-react"
+import {
+  Download,
+  Github,
+  Linkedin,
+  Mail,
+  GraduationCap,
+  FolderGit2,
+  Award,
+  Sparkles,
+  BadgeCheck,
+  ExternalLink,
+} from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Reveal } from "@/components/motion"
-import { profile, education, projects, patents, achievements, skillGroups } from "@/lib/portfolio-data"
+import {
+  profile,
+  education,
+  projects,
+  patents,
+  achievements,
+  skillGroups,
+  certifications,
+} from "@/lib/portfolio-data"
 
 export const metadata: Metadata = {
   title: "Resume",
@@ -130,8 +149,44 @@ export default function ResumePage() {
                     </Link>
                     {project.badge && <span className="text-xs text-muted-foreground">· {project.badge}</span>}
                   </div>
+                  {(project.period || project.context) && (
+                    <p className="mt-1 text-xs text-muted-foreground">
+                      {[project.period, project.context].filter(Boolean).join(" · ")}
+                    </p>
+                  )}
                   <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{project.overview}</p>
                   <p className="mt-1 text-xs text-muted-foreground/80">{project.techStack.join(" · ")}</p>
+                </div>
+              ))}
+            </div>
+          </Block>
+        </Reveal>
+
+        <Reveal delay={0.18}>
+          <Block icon={BadgeCheck} title="Certifications">
+            <div className="space-y-4">
+              {certifications.map((certification) => (
+                <div key={certification.credentialId}>
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                    <h3 className="font-medium">{certification.title}</h3>
+                    <span className="text-xs text-muted-foreground">
+                      {certification.issued}
+                      {certification.expires ? ` · Expires ${certification.expires}` : ""}
+                    </span>
+                  </div>
+                  <div className="mt-1 flex flex-wrap items-center justify-between gap-2 text-sm text-muted-foreground">
+                    <span className="break-all">
+                      {certification.issuer} · ID: {certification.credentialId}
+                    </span>
+                    <a
+                      href={certification.credentialUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-primary hover:underline"
+                    >
+                      Verify <ExternalLink className="h-3.5 w-3.5" />
+                    </a>
+                  </div>
                 </div>
               ))}
             </div>

@@ -53,32 +53,53 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
         <h1 className="text-balance text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl">{project.title}</h1>
         <p className="mt-4 text-pretty text-lg text-muted-foreground">{project.tagline}</p>
 
-        <div className="mt-6 flex flex-wrap gap-3">
-          <Button asChild>
-            <a href={project.github} target="_blank" rel="noopener noreferrer">
-              <Github className="mr-2 h-4 w-4" />
-              GitHub
-            </a>
-          </Button>
-          <Button asChild variant="outline">
-            <a href={project.demo} target="_blank" rel="noopener noreferrer">
-              <ExternalLink className="mr-2 h-4 w-4" />
-              Live Demo
-            </a>
-          </Button>
-        </div>
+        {(project.period || project.context) && (
+          <p className="mt-3 text-sm text-muted-foreground">
+            {[project.period, project.context].filter(Boolean).join(' · ')}
+          </p>
+        )}
+
+        {(project.github || project.demo) && (
+          <div className="mt-6 flex flex-wrap gap-3">
+            {project.github && (
+              <Button asChild>
+                <a href={project.github} target="_blank" rel="noopener noreferrer">
+                  <Github className="mr-2 h-4 w-4" />
+                  GitHub
+                </a>
+              </Button>
+            )}
+            {project.demo && (
+              <Button asChild variant="outline">
+                <a href={project.demo} target="_blank" rel="noopener noreferrer">
+                  <ExternalLink className="mr-2 h-4 w-4" />
+                  Live Demo
+                </a>
+              </Button>
+            )}
+          </div>
+        )}
       </Reveal>
 
       <Reveal delay={0.1}>
         <div className="relative mt-10 aspect-video overflow-hidden rounded-2xl border border-border">
-          <Image
-            src={project.image || "/placeholder.svg"}
-            alt={`${project.title} preview`}
-            fill
-            className="object-cover"
-            sizes="(max-width: 896px) 100vw, 896px"
-            priority
-          />
+          {project.image ? (
+            <Image
+              src={project.image}
+              alt={`${project.title} preview`}
+              fill
+              className="object-cover"
+              sizes="(max-width: 896px) 100vw, 896px"
+              priority
+            />
+          ) : (
+            <div className="grid size-full place-items-center bg-gradient-to-br from-primary/20 via-background to-secondary/20">
+              <div className="text-center">
+                <Cpu className="mx-auto size-12 text-primary/80" />
+                <p className="mt-3 font-medium text-foreground/80">{project.title}</p>
+              </div>
+            </div>
+          )}
         </div>
       </Reveal>
 
