@@ -6,7 +6,7 @@ import { profile, projects, skillGroups, education, patents, about } from "@/lib
 
 type Line = { type: "input" | "output"; text: string }
 
-const PROMPT = "guest@linghuraj ~ %"
+const PROMPT = "guest@portfolio ~ %"
 
 function buildResponse(raw: string): string[] {
   const cmd = raw.trim().toLowerCase()
@@ -15,7 +15,7 @@ function buildResponse(raw: string): string[] {
     case "help":
       return [
         "Available commands:",
-        "  about       Who is Linghuraj?",
+        "  about       Who is Linghuraj Periyaswamy Ramani?",
         "  projects    List featured projects",
         "  skills      Technical skill stack",
         "  education   Academic background",

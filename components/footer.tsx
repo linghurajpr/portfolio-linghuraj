@@ -22,7 +22,7 @@ export function Footer() {
             className="flex items-center gap-2 text-sm font-semibold"
           >
             <span className="grid size-7 place-items-center rounded-md bg-primary text-primary-foreground font-mono text-xs">
-              LP
+              LPR
             </span>
             {profile.name}
           </Link>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" fill="none">
+  <title>Smart Classroom — Learning and student support</title>
+  <desc>A warm, modern classroom illustration with a learning dashboard and students, representing a student progress and support platform.</desc>
+  <defs>
+    <linearGradient id="room" x1="70" y1="0" x2="1110" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#202044"/>
+      <stop offset=".52" stop-color="#3D4675"/>
+      <stop offset="1" stop-color="#D48B77"/>
+    </linearGradient>
+    <linearGradient id="board" x1="257" y1="167" x2="938" y2="435" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#152C43"/>
+      <stop offset="1" stop-color="#1E3D4A"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="246" y1="494" x2="959" y2="652" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9A873"/>
+      <stop offset="1" stop-color="#8C5D5E"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="matrix(1 0 0 1 911 178)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE0A5" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#FFE0A5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grain" width="74" height="74" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="17" r="1.2" fill="#FFF3DF" fill-opacity=".22"/>
+      <circle cx="58" cy="51" r="1" fill="#FFF3DF" fill-opacity=".18"/>
+    </pattern>
+  </defs>
+  <path fill="url(#room)" d="M0 0h1200v750H0z"/>
+  <path fill="url(#light)" d="M440 0h760v630H440z"/>
+  <path fill="url(#grain)" d="M0 0h1200v750H0z"/>
+
+  <path d="M0 566c173-42 357-61 550-56 231 7 450 27 650 78v162H0V566Z" fill="#272A4B" fill-opacity=".68"/>
+  <path d="M119 142h961v342H119z" fill="#101A34" fill-opacity=".28" stroke="#F3E2CB" stroke-opacity=".22" stroke-width="2"/>
+  <rect x="234" y="170" width="736" height="264" rx="18" fill="url(#board)" stroke="#C8D6E8" stroke-opacity=".48" stroke-width="3"/>
+  <path d="M275 213h195" stroke="#A9B7D8" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>
+  <text x="275" y="250" fill="#E8ECF5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="1">LEARNING PROGRESS</text>
+  <text x="275" y="276" fill="#9EABC7" font-family="Arial, Helvetica, sans-serif" font-size="13">A clearer view of every learner's journey</text>
+
+  <g transform="translate(288 306)">
+    <rect width="189" height="88" rx="12" fill="#FFFFFF" fill-opacity=".055" stroke="#FFFFFF" stroke-opacity=".1"/>
+    <circle cx="34" cy="34" r="17" fill="#8AE2DC" fill-opacity=".2"/>
+    <path d="M26 34h16M34 26v16" stroke="#8AE2DC" stroke-width="2" stroke-linecap="round"/>
+    <path d="M63 27h93M63 42h73M63 58h81" stroke="#BFCBE1" stroke-opacity=".56" stroke-width="4" stroke-linecap="round"/>
+    <path d="M21 75h143" stroke="#A78BFA" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(501 306)">
+    <rect width="189" height="88" rx="12" fill="#FFFFFF" fill-opacity=".055" stroke="#FFFFFF" stroke-opacity=".1"/>
+    <path d="M23 67V43l24-16 22 12 24-20 24 16 23-10" stroke="#8AE2DC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M22 69h136" stroke="#BFCBE1" stroke-opacity=".28" stroke-width="2"/>
+    <circle cx="47" cy="43" r="4" fill="#8AE2DC"/><circle cx="69" cy="39" r="4" fill="#8AE2DC"/>
+    <circle cx="93" cy="19" r="4" fill="#8AE2DC"/><circle cx="117" cy="35" r="4" fill="#8AE2DC"/>
+  </g>
+  <g transform="translate(714 306)">
+    <rect width="219" height="88" rx="12" fill="#FFFFFF" fill-opacity=".055" stroke="#FFFFFF" stroke-opacity=".1"/>
+    <circle cx="45" cy="44" r="22" stroke="#F6C779" stroke-opacity=".32" stroke-width="9"/>
+    <path d="M45 22a22 22 0 0 1 20 31" stroke="#F6C779" stroke-width="9" stroke-linecap="round"/>
+    <path d="M83 29h105M83 45h87M83 61h96" stroke="#BFCBE1" stroke-opacity=".56" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <path d="M583 434v68M622 434v68" stroke="#D3C5A9" stroke-opacity=".6" stroke-width="5"/>
+  <path d="M270 495h660l-30 58H299l-29-58Z" fill="url(#desk)" stroke="#F4D6B2" stroke-opacity=".48" stroke-width="2"/>
+  <path d="M330 553v91M873 553v91" stroke="#6D5160" stroke-width="12" stroke-linecap="round"/>
+  <path d="M448 512h110v11H448zM462 523v28M545 523v28" fill="#F1D4AA"/>
+  <path d="M448 512h110v11H448zM462 523v28M545 523v28" stroke="#F1D4AA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M460 505h72" stroke="#E8E7F0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M680 514h92v8h-92zM689 523v27M763 523v27" fill="#1A3047"/>
+  <path d="M680 514h92v8h-92zM689 523v27M763 523v27" stroke="#A7DCD6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g fill="#171D39">
+    <path d="M337 622c0-44 25-71 63-71 38 0 63 27 63 71v53H337v-53Z"/>
+    <path d="M584 617c0-48 27-77 68-77s68 29 68 77v58H584v-58Z"/>
+    <path d="M822 624c0-41 24-68 60-68s60 27 60 68v51H822v-51Z"/>
+  </g>
+  <g fill="#D9A986">
+    <circle cx="400" cy="539" r="25"/><circle cx="652" cy="530" r="28"/><circle cx="882" cy="547" r="24"/>
+  </g>
+  <g fill="#24233F">
+    <path d="M375 539c0-23 10-39 27-43 20-5 39 11 42 39-15-12-29-16-43-11-9 3-17 8-26 15Z"/>
+    <path d="M623 530c0-25 12-42 31-46 22-5 43 12 46 43-16-13-32-17-48-12-10 3-19 9-29 15Z"/>
+    <path d="M858 547c0-22 10-37 26-41 19-5 38 10 41 37-14-11-28-15-42-10-9 3-17 8-25 14Z"/>
+  </g>
+  <g fill="#F6C779">
+    <circle cx="400" cy="538" r="2"/><circle cx="652" cy="529" r="2"/><circle cx="882" cy="546" r="2"/>
+  </g>
+
+  <rect x="68" y="58" width="252" height="36" rx="18" fill="#171B3A" fill-opacity=".55" stroke="#EAE4FF" stroke-opacity=".2"/>
+  <circle cx="89" cy="76" r="4" fill="#A78BFA"/>
+  <text x="104" y="81" fill="#ECEBFC" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">EDUCATION · STUDENT SUPPORT</text>
+
+  <path d="M0 654h1200v96H0z" fill="#171A35" fill-opacity=".78"/>
+  <text x="68" y="699" fill="#F5F3FA" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="600" letter-spacing="-1">Smart Classroom</text>
+  <text x="70" y="727" fill="#C5C4DF" font-family="Arial, Helvetica, sans-serif" font-size="15">Helping educators see progress and support every learner</text>
+</svg>

@@ -4,7 +4,7 @@
  */
 
 export const profile = {
-  name: 'LINGHURAJ P R',
+  name: 'Linghuraj Periyaswamy Ramani',
   role: 'Aspiring AI Systems & Security Engineer',
   // Editable placeholder links — replace with your real URLs.
   email: 'linghurajpr@gmail.com',
@@ -20,10 +20,10 @@ export const profile = {
 } as const
 
 export const about = {
-  headline: 'Building intelligent systems that see, understand, and act.',
+  headline: 'Building practical AI at the intersection of vision, language, and human needs.',
   paragraphs: [
-    'I completed a Bachelor of Technology in Information Technology and am currently pursuing an MSc in Artificial Intelligence Systems at EPITA School of Engineering and Computer Science in Paris, France.',
-    'My work sits at the intersection of computer vision, generative AI, and intelligent automation — from patent-backed traffic systems to diffusion-based design tools and assistive technology for the visually impaired.',
+    'I’m an Information Technology graduate currently pursuing an MSc in Artificial Intelligence Systems at EPITA in Paris. I’m interested in turning advances in AI into thoughtful, useful systems.',
+    'Across computer vision, generative AI, and intelligent automation, I’ve worked on projects ranging from assistive tools and traffic systems to interior design and edge-AI prototypes. I enjoy the full journey—from framing a problem and integrating models to shaping a clear, reliable user experience.',
   ],
   interests: [
     'Artificial Intelligence',
@@ -307,6 +307,7 @@ export const projects: Project[] = [
     slug: 'cattle-behavior-detection',
     title: 'Cattle Behavior Detection System',
     tagline: 'A computer-vision platform for monitoring livestock behavior and welfare.',
+    image: '/projects/cattle-behavior.svg',
     period: 'October 2024 – November 2024',
     context: 'Sri Shakthi Institute of Engineering and Technology',
     tags: ['Python', 'Flask', 'YOLOv5', 'OpenCV', 'AWS'],
@@ -338,6 +339,7 @@ export const projects: Project[] = [
     slug: 'car-rental-management-system',
     title: 'Car Rental Management System',
     tagline: 'A web platform for car bookings, rental tracking, and administration.',
+    image: '/projects/car-rental.svg',
     period: 'December 2023 – March 2024',
     context: 'Sri Shakthi Institute of Engineering and Technology',
     tags: ['PHP', 'HTML', 'CSS', 'MySQL', 'MongoDB'],
@@ -368,6 +370,7 @@ export const projects: Project[] = [
     slug: 'smart-classroom',
     title: 'Smart Classroom',
     tagline: 'A student management platform for tracking progress and supporting learners.',
+    image: '/projects/smart-classroom.svg',
     period: 'June 2023 – August 2023',
     context: 'Sri Shakthi Institute of Engineering and Technology',
     tags: ['Python', 'Django', 'Student Management', 'Data Tracking'],

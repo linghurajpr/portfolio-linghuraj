@@ -54,7 +54,7 @@ export function Navbar() {
             className="flex items-center gap-2 text-sm font-semibold tracking-tight"
           >
             <span className="grid size-7 place-items-center rounded-md bg-primary text-primary-foreground font-mono text-xs">
-              LP
+              LPR
             </span>
             <span className="hidden sm:inline">{profile.name}</span>
           </Link>

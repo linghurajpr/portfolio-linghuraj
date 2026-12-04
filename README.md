@@ -1,4 +1,4 @@
-# Linghuraj P R — Portfolio
+# Linghuraj Periyaswamy Ramani — Portfolio
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-149eca?logo=react)](https://react.dev/)

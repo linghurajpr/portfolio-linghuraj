@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" fill="none">
+  <title>Cattle Behavior Detection — Smart livestock monitoring</title>
+  <desc>A calm countryside scene with cattle in a green pasture at sunrise, representing computer vision for livestock welfare.</desc>
+  <defs>
+    <linearGradient id="sky" x1="120" y1="0" x2="1090" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17243C"/>
+      <stop offset=".48" stop-color="#426A69"/>
+      <stop offset="1" stop-color="#E7B878"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(1 0 0 1 852 235)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE7AE"/>
+      <stop offset="1" stop-color="#F9C779" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#638879"/>
+      <stop offset="1" stop-color="#315B51"/>
+    </linearGradient>
+    <linearGradient id="field" x1="558" y1="390" x2="570" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#496F54"/>
+      <stop offset="1" stop-color="#1D3D3B"/>
+    </linearGradient>
+    <linearGradient id="cow" x1="431" y1="352" x2="748" y2="557" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2E9D7"/>
+      <stop offset="1" stop-color="#C8B99D"/>
+    </linearGradient>
+    <pattern id="stars" width="94" height="83" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="14" r="1.3" fill="#FFF2D7" fill-opacity=".42"/>
+      <circle cx="61" cy="51" r="1" fill="#FFF2D7" fill-opacity=".3"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v750H0z"/>
+  <path fill="url(#sun)" d="M452 0h748v550H452z"/>
+  <path fill="url(#stars)" d="M0 0h1200v380H0z"/>
+
+  <circle cx="851" cy="229" r="80" fill="#FFE3A5" fill-opacity=".82"/>
+  <circle cx="851" cy="229" r="115" stroke="#FFE8BE" stroke-opacity=".15"/>
+
+  <path d="M0 401c122-84 238-122 348-115 131 8 219 82 336 75 110-7 196-81 321-71 66 5 131 28 195 69v190H0V401Z" fill="#57766B"/>
+  <path d="M0 465c143-69 271-78 386-27 90 40 170 58 258 34 146-40 255-113 405-79 54 12 104 34 151 66v190H0V465Z" fill="url(#hill)"/>
+  <path d="M0 530c177-62 329-43 469 26 124 61 235 74 357 19 131-59 244-76 374-29v204H0V530Z" fill="url(#field)"/>
+
+  <g opacity=".36" stroke="#D7CDA8" stroke-width="2">
+    <path d="M80 564c167-45 329-27 482 54"/>
+    <path d="M44 621c194-54 384-27 565 79"/>
+    <path d="M1023 552c-119 23-218 66-299 130"/>
+  </g>
+  <g fill="#B5C98B" fill-opacity=".72">
+    <path d="M94 548c-3-18 7-30 20-42 6 18 2 32-20 42ZM108 551c4-17 17-25 34-31-3 19-14 30-34 31Z"/>
+    <path d="M1092 547c-2-16 7-27 19-38 5 17 1 29-19 38ZM1107 550c4-15 16-22 31-27-3 17-13 26-31 27Z"/>
+    <path d="M286 635c-2-14 5-23 15-32 4 14 1 24-15 32ZM299 637c3-12 13-18 25-22-2 14-10 21-25 22Z"/>
+  </g>
+
+  <g fill="url(#cow)" stroke="#443F37" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+    <path d="M433 402c0-25 20-45 45-45h183c33 0 58 25 58 58v77c0 20-16 36-36 36H476c-24 0-43-19-43-43v-83Z"/>
+    <path d="M681 388c15-27 39-41 65-37 25 4 42 23 43 48l-8 43-70-2-30-52Z"/>
+    <path d="M713 352c-4-20 4-31 16-35 5 16 4 25-4 38M756 356c8-17 20-22 34-17-7 14-16 21-31 23"/>
+    <path d="M483 516v67M525 520v63M652 520v63M696 508v75"/>
+    <path d="M433 407c-28-18-43-13-48 12-4 21 5 34 28 37l20-10M433 389c-15-17-29-20-42-9"/>
+    <path d="M767 399c20-12 34-6 39 15 3 18-3 28-19 33"/>
+  </g>
+  <path d="M452 384c27 11 34 32 22 57-10 22-27 29-49 20-11-25-3-51 27-77Z" fill="#594C43" fill-opacity=".82"/>
+  <path d="M604 360c20 17 24 40 13 67-10 24-28 37-54 38-15-30-10-63 15-92l26-13Z" fill="#6A5B4C" fill-opacity=".8"/>
+  <path d="M733 389c12 5 20 15 21 30l-11 20-30-4 20-46Z" fill="#8A7560"/>
+  <circle cx="760" cy="406" r="3.5" fill="#252821"/>
+  <path d="M771 425c-8 6-16 7-23 2" stroke="#443F37" stroke-width="3" stroke-linecap="round"/>
+
+  <g fill="#F6C779" fill-opacity=".6">
+    <circle cx="359" cy="454" r="4"/><circle cx="388" cy="472" r="3"/><circle cx="814" cy="490" r="4"/>
+    <circle cx="847" cy="470" r="3"/><circle cx="314" cy="500" r="3"/>
+  </g>
+
+  <rect x="68" y="58" width="252" height="36" rx="18" fill="#0E2027" fill-opacity=".5" stroke="#E3F0D8" stroke-opacity=".24"/>
+  <circle cx="89" cy="76" r="4" fill="#B5C98B"/>
+  <text x="104" y="81" fill="#F0F0D8" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">LIVESTOCK · COMPUTER VISION</text>
+
+  <path d="M0 654h1200v96H0z" fill="#0B1E20" fill-opacity=".68"/>
+  <text x="68" y="699" fill="#F5F1E5" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="600" letter-spacing="-1">Cattle Behavior Detection</text>
+  <text x="70" y="727" fill="#BCD0B8" font-family="Arial, Helvetica, sans-serif" font-size="15">Computer vision for livestock monitoring and welfare</text>
+</svg>

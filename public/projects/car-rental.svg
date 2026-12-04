@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" fill="none">
+  <title>Car Rental Management System — Modern mobility</title>
+  <desc>A stylized electric-blue car driving through a modern city at dusk, representing a car rental booking platform.</desc>
+  <defs>
+    <linearGradient id="sky" x1="140" y1="18" x2="1048" y2="733" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17213C"/>
+      <stop offset=".52" stop-color="#433F68"/>
+      <stop offset="1" stop-color="#E69472"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(1 0 0 1 872 292)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD19B" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#F09A80" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="car" x1="327" y1="373" x2="883" y2="557" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8AE2DC"/>
+      <stop offset=".55" stop-color="#4CB6C1"/>
+      <stop offset="1" stop-color="#327D9F"/>
+    </linearGradient>
+    <linearGradient id="road" x1="608" y1="496" x2="607" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34445F"/>
+      <stop offset="1" stop-color="#131C31"/>
+    </linearGradient>
+    <pattern id="stars" width="96" height="80" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.3" fill="#FFF5E7" fill-opacity=".42"/>
+      <circle cx="70" cy="47" r="1" fill="#FFF5E7" fill-opacity=".35"/>
+    </pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v750H0z"/>
+  <path fill="url(#sun)" d="M475 0h725v585H475z"/>
+  <path fill="url(#stars)" d="M0 0h1200v430H0z"/>
+  <circle cx="872" cy="283" r="78" fill="#FFD29C" fill-opacity=".86"/>
+  <circle cx="872" cy="283" r="117" stroke="#FFE0BD" stroke-opacity=".2"/>
+
+  <g fill="#202B48">
+    <path d="M0 389h71V258H0zM82 389h56V214H82zM149 389h90V290h-90zM251 389h62V238h-62z"/>
+    <path d="M929 389h54V251h-54zM994 389h86V205h-86zM1090 389h110V278h-110z"/>
+  </g>
+  <g fill="#F6C779" fill-opacity=".56">
+    <path d="M98 236h8v12h-8zM119 236h8v12h-8zM178 306h8v12h-8zM204 306h8v12h-8z"/>
+    <path d="M1013 226h8v12h-8zM1042 226h8v12h-8zM1063 226h8v12h-8zM1122 299h8v12h-8zM1151 299h8v12h-8z"/>
+  </g>
+
+  <path d="M0 464c205-51 399-70 604-61 192 9 397-4 596-54v401H0V464Z" fill="#3B3D59"/>
+  <path d="M0 574c198-62 397-96 600-99 210-3 412 23 600 78v197H0V574Z" fill="url(#road)"/>
+  <path d="M579 504 515 750M621 504l78 246" stroke="#D9D3CA" stroke-opacity=".22" stroke-width="3"/>
+  <path d="M599 553v39M603 631v49M608 724v26" stroke="#FFE5B5" stroke-opacity=".65" stroke-width="6" stroke-linecap="round"/>
+  <path d="M180 606c122-50 237-72 346-68M848 553c70 9 133 25 188 47" stroke="#75D7D1" stroke-opacity=".38" stroke-width="3" stroke-linecap="round"/>
+
+  <ellipse cx="606" cy="548" rx="300" ry="33" fill="#061321" fill-opacity=".55"/>
+  <ellipse cx="609" cy="550" rx="252" ry="20" fill="#61D5D0" fill-opacity=".24" filter="url(#glow)"/>
+
+  <path d="m316 473 57-16 89-99c17-19 41-29 66-29h167c31 0 61 14 81 39l67 85 47 17c24 9 39 32 39 58v33c0 20-16 36-36 36H337c-23 0-42-19-42-42v-42c0-18 8-34 21-40Z" fill="url(#car)" stroke="#C2F6EA" stroke-opacity=".78" stroke-width="3"/>
+  <path d="m481 364-78 86h190v-97h-65c-18 0-35 4-47 11Z" fill="#1C344D" stroke="#A5EEE5" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M611 353v97h211l-59-73c-14-16-35-24-56-24H611Z" fill="#20354C" stroke="#A5EEE5" stroke-opacity=".55" stroke-width="2"/>
+  <path d="m402 451 31-33M847 451h75M322 489l-22 21M950 488l24 15" stroke="#E9FEF1" stroke-opacity=".72" stroke-width="4" stroke-linecap="round"/>
+  <path d="M427 505h447" stroke="#D6F4E8" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/>
+  <path d="M522 493h99M645 493h95" stroke="#18455A" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+
+  <g fill="#121A2A" stroke="#94DDD7" stroke-width="4">
+    <circle cx="426" cy="558" r="45"/>
+    <circle cx="426" cy="558" r="20" fill="#A2D8CE" fill-opacity=".85"/>
+    <circle cx="851" cy="558" r="45"/>
+    <circle cx="851" cy="558" r="20" fill="#A2D8CE" fill-opacity=".85"/>
+  </g>
+  <g stroke="#E3FFF5" stroke-opacity=".76" stroke-width="3">
+    <path d="M426 538v40M406 558h40M851 538v40M831 558h40"/>
+  </g>
+  <path d="M340 473h62" stroke="#F9D29A" stroke-width="7" stroke-linecap="round"/>
+
+  <rect x="68" y="58" width="226" height="36" rx="18" fill="#101A32" fill-opacity=".58" stroke="#E4EAFF" stroke-opacity=".22"/>
+  <circle cx="89" cy="76" r="4" fill="#8AE2DC"/>
+  <text x="104" y="81" fill="#E8EDFC" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">MOBILITY · WEB PLATFORM</text>
+
+  <path d="M0 654h1200v96H0z" fill="#10182A" fill-opacity=".74"/>
+  <text x="68" y="699" fill="#F5F4F7" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="600" letter-spacing="-1">Car Rental Management</text>
+  <text x="70" y="727" fill="#C5C6D9" font-family="Arial, Helvetica, sans-serif" font-size="15">Bookings, rental tracking, and a smoother journey</text>
+</svg>
